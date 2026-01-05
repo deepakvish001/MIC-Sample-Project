@@ -1,0 +1,7 @@
+{
+  "name": "SocialBridge AI - Intelligent Social Commerce Platform",
+  "description": "A comprehensive Meesho-style retail management platform leveraging AI for RTO prediction, demand forecasting, and logistics optimization to empower suppliers and resellers in the social commerce ecosystem.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
